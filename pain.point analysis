@@ -1,0 +1,77 @@
+
+# Pain Point Analysis – Blinkit
+
+## Project
+Reducing Out-of-Stock Products
+
+## Objective
+Identify major customer problems related to
+product unavailability and improve the shopping
+experience.
+
+## 1. Identified Pain Points
+
+### Pain Point 1: Product Unavailability
+Customers cannot purchase their desired products
+because they are out of stock.
+
+Impact: High
+
+### Pain Point 2: No Alternative Suggestions
+Customers struggle to find similar products.
+
+Impact: High
+
+### Pain Point 3: Incorrect Stock Information
+Customers may see availability information that
+does not match actual inventory.
+
+Impact: High
+
+### Pain Point 4: No Back-in-Stock Notification
+Customers may not know when unavailable products
+become available again.
+
+Impact: Medium
+
+### Pain Point 5: Poor Shopping Experience
+Repeated stockouts may frustrate customers
+and reduce trust.
+
+Impact: High
+
+## 2. Root Cause Hypotheses
+
+- Inaccurate inventory tracking.
+- Demand forecasting challenges.
+- Delayed inventory updates.
+- High demand for popular products.
+- Supply chain disruptions.
+
+Note: These are hypotheses, not confirmed
+internal Blinkit operational causes.
+
+## 3. Customer Impact
+
+- Customer frustration.
+- Lost purchase opportunities.
+- Reduced customer satisfaction.
+- Potential customer churn.
+- Reduced customer trust.
+
+## 4. Opportunity Areas
+
+- Improve real-time inventory accuracy.
+- Recommend alternative products.
+- Introduce back-in-stock notifications.
+- Improve demand forecasting.
+
+## 5. Conclusion
+
+Blinkit has an opportunity to improve customer
+experience by reducing stockouts, improving
+availability information and helping customers
+find alternatives quickly.
+
+Research validation is required before
+finalizing the problem priorities.
